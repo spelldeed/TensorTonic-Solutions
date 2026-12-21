@@ -9,7 +9,7 @@ def positional_encoding(seq_len: int, d_model: int, base: float = 10000.0) -> np
     # print(i)
     for pos in range(0, seq_len):
         for i_val in range(0,i): 
-            print(pos, i_val)
+            # print(pos, i_val)
             expo = (2*i_val)/d_model
             pos_encoding[pos, 2*i_val] = np.sin(pos/(base**expo))
             if d_model%2 != 0 and (i_val*2)+1 == d_model:
